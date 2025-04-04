@@ -8,4 +8,6 @@
 
 - The `catch` keyword is not listed in any group.  Should it?
 
+- What are the `IN` and `OUT` in the [main proc of adup.sd7](https://github.com/ThomasMertes/seed7/blob/master/prg/addup.sd7#L122)?  Are they keywords?
+
 
