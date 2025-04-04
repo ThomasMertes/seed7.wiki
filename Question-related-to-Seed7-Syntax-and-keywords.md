@@ -6,4 +6,6 @@
 
   Is `inout` really used in the 2 different contexts?  If so can you identify a context for the first of the 2 cases?
 
+- The catch keyword is not listed in any group.  Should it?
+
 
