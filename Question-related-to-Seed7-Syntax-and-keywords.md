@@ -10,7 +10,7 @@
 
 - What are the `IN` and `OUT` in the [main proc of adup.sd7](https://github.com/ThomasMertes/seed7/blob/master/prg/addup.sd7#L122)?  Are they keywords?
 
-- Is `raise` a keyword?  `catch` is mentionned but not `raise`.
+- Is `raise` a keyword?  `catch` is mentioned but not `raise`.
 
 - Is `NIL` a constant?  It is used in s7c.sd7.  It's also missing in the keyword list.
 
