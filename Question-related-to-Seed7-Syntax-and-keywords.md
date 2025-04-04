@@ -13,6 +13,7 @@
 - Is `raise` a keyword?  `catch` is mentioned but not `raise`.
 
 - Is `NIL` a constant?  It is used in s7c.sd7.  It's also missing in the keyword list.
-
+ 
+- Is `$ message` a pragma or something to tell the compiler to emit a message.  Are there other such controls?
 
 
