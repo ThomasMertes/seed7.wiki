@@ -1,19 +1,19 @@
 # Questions related to Seed7 keywords
  [Ref: Syntax Highlighting](https://thomasmertes.github.io/Seed7Home/faq.htm#add_syntax_highlighting)
-- The keyword `inout` appears in two lists: 
+- The keyword `inout` appears in two lists: **(answer: I have fixed this)**
    - Keywords which are used in statements. 
    - Keywords which introduce declarations.
 
   Is `inout` really used in the 2 different contexts?  If so can you identify a context for the first of the 2 cases?
 
-- The `catch` keyword is not listed in any group.  Should it?
+- The `catch` keyword is not listed in any group.  Should it? **(answer: `catch` can be in the middle of a `block` statement)**
 
-- What are the `IN` and `OUT` in the [main proc of adup.sd7](https://github.com/ThomasMertes/seed7/blob/master/prg/addup.sd7#L122)?  Are they keywords?
+- What are the `IN` and `OUT` in the [main proc of adup.sd7](https://github.com/ThomasMertes/seed7/blob/master/prg/addup.sd7#L122)?  Are they keywords? **(answer: They are not keywords but variables)**
 
-- Is `raise` a keyword?  `catch` is mentioned but not `raise`.
+- Is `raise` a keyword?  `catch` is mentioned but not `raise`. **(answer: I added `raise` as keyword which introduces a statement)**
 
-- Is `NIL` a constant?  It is used in s7c.sd7.  It's also missing in the keyword list.
+- Is `NIL` a constant?  It is used in s7c.sd7.  It's also missing in the keyword list. **(answer: `NIL` is a constant. I added it to the list of constants)**
  
-- Is `$ message` a pragma or something to tell the compiler to emit a message.  Are there other such controls?
+- Is `$ message` a pragma or something to tell the compiler to emit a message.  Are there other such controls? **(answer: A `$` is used to introduce syntax- and system-declarations as well as pragmas)**
 
 
