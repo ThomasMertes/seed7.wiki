@@ -8,7 +8,7 @@
 
 - The `catch` keyword is not listed in any group.  Should it? **(answer: `catch` can be in the middle of a `block` statement)**
 
-- What are the `IN` and `OUT` in the [main proc of adup.sd7](https://github.com/ThomasMertes/seed7/blob/master/prg/addup.sd7#L122)?  Are they keywords? **(answer: They are not keywords but variables)**
+- What are the `IN` and `OUT` in the [main proc of adup.sd7](https://github.com/ThomasMertes/seed7/blob/master/prg/addup.sd7#L122)?  Are they keywords? **(answer: They are not keywords but variables)**. I thought all variables needed to be declared, and they are not declared locally in main; are they global variables?
 
 - Is `raise` a keyword?  `catch` is mentioned but not `raise`. **(answer: I added `raise` as keyword which introduces a statement)**
 
