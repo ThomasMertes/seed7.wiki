@@ -13,6 +13,8 @@
 - Is `raise` a keyword?  `catch` is mentioned but not `raise`. **(answer: I added `raise` as keyword which introduces a statement)**
 
 - Is `NIL` a constant?  It is used in s7c.sd7.  It's also missing in the keyword list. **(answer: `NIL` is a constant. I added it to the list of constants)**
+
+- I assume there are predefined exceptions, such as `RANGE_ERROR`.  Are there others?  Are these defined C pre-processor 'constants' defined in common.h?
  
 - Is `$ message` a pragma or something to tell the compiler to emit a message.  Are there other such controls? **(answer: A `$` is used to introduce syntax- and system-declarations as well as pragmas)**
 
