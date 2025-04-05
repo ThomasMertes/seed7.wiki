@@ -1,6 +1,6 @@
 # Questions related to Seed7 keywords
  [Ref: Syntax Highlighting](https://thomasmertes.github.io/Seed7Home/faq.htm#add_syntax_highlighting)
-- The keyword `inout` appears in two lists: **(answer: I have fixed this)**
+- The keyword `inout` appears in two lists: **(answer: I have fixed this)** How? 
    - Keywords which are used in statements. 
    - Keywords which introduce declarations.
 
