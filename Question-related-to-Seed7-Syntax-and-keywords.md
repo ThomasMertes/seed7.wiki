@@ -16,6 +16,6 @@
 
 - Is `$ message` a pragma or something to tell the compiler to emit a message.  Are there other such controls? **(answer: A `$` is used to introduce syntax- and system-declarations as well as pragmas)**
 
-- I assume there are predefined exceptions, such as `RANGE_ERROR`.  Are there others?  Are these defined C pre-processor 'constants' defined in common.h?  Also, there are 10 values but more symbols, so several have the value 9.  How can the code distinguish between them?
+- I assume there are predefined exceptions, such as `RANGE_ERROR`.  Are there others?  Are these defined C pre-processor 'constants' defined in common.h?  Also, there are 10 values but more symbols, so several have the value 9.  How can the code distinguish between them? **(answer: I created a list of exceptions in [Syntax Highlighting](https://thomasmertes.github.io/Seed7Home/faq.htm#add_syntax_highlighting). That several exception macros use the value 9 is because of documentation in the code)**
 
 
